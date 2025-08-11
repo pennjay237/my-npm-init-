@@ -1,0 +1,16 @@
+{
+  "name": "my-npm-init",
+  "version": "1.0.0",
+  "description": "A new project",
+  "main": "app.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/repo.git"
+  },
+  "keywords": [],
+  "author": "penn-jude",
+  "license": "ISC"
+}
